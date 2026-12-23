@@ -35,3 +35,17 @@ button,input{font:inherit}
 @media(max-width:980px){.page{grid-template-columns:1fr;gap:38px;padding:34px 16px 52px}.intro{position:static;padding-top:0}h1{font-size:46px}.phone{min-height:0}}
 @media(max-width:480px){.chips,.sliderRow,.smartBox{margin-left:0}.featureCard{min-height:146px;padding:16px}.categoryTile{min-height:112px;padding:16px}}
 
+
+
+/* menu-open-animation */
+.screen{animation:screenIn .38s cubic-bezier(.22,1,.36,1) both}
+@keyframes screenIn{from{opacity:0;transform:translateX(28px) scale(.985)}to{opacity:1;transform:translateX(0) scale(1)}}
+@keyframes itemIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.actionTile,.featureCard,.appearanceCard,.categoryTile,.preview,.controls .control{animation:itemIn .45s cubic-bezier(.22,1,.36,1) both}
+.actionRow .actionTile:nth-child(2){animation-delay:.05s}.actionRow .actionTile:nth-child(3){animation-delay:.1s}
+.featureGrid .featureCard:nth-child(1){animation-delay:.08s}.featureGrid .featureCard:nth-child(2){animation-delay:.13s}.featureGrid .featureCard:nth-child(3){animation-delay:.18s}.featureGrid .featureCard:nth-child(4){animation-delay:.23s}
+.appearanceCard{animation-delay:.26s}
+.categoryGrid .categoryTile:nth-child(1){animation-delay:.3s}.categoryGrid .categoryTile:nth-child(2){animation-delay:.35s}.categoryGrid .categoryTile:nth-child(3){animation-delay:.4s}.categoryGrid .categoryTile:nth-child(4){animation-delay:.45s}.categoryGrid .categoryTile:nth-child(5){animation-delay:.5s}.categoryGrid .categoryTile:nth-child(6){animation-delay:.55s}
+.controls .control:nth-child(1){animation-delay:.05s}.controls .control:nth-child(2){animation-delay:.1s}.controls .control:nth-child(3){animation-delay:.15s}.controls .control:nth-child(4){animation-delay:.2s}.controls .control:nth-child(5){animation-delay:.25s}.controls .control:nth-child(6){animation-delay:.3s}.controls .control:nth-child(7){animation-delay:.35s}.controls .control:nth-child(8){animation-delay:.4s}
+@media(prefers-reduced-motion:reduce){.screen,.actionTile,.featureCard,.appearanceCard,.categoryTile,.preview,.controls .control{animation:none}}
+
