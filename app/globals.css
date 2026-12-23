@@ -99,3 +99,5 @@ h1{font-size:52px;line-height:1.02;letter-spacing:-.035em;margin:0 0 18px}
 .phone .backButton,.phone .previewButton{background:var(--accent)!important}
 .copyButton{border:0;background:#a855f7;color:#fff;border-radius:999px;padding:11px 16px;cursor:pointer;font-weight:700;margin:0 0 18px 10px}
 
+
+.sliderRow{display:flex;align-items:center;gap:12px;margin:13px 0 1px 43px}.sliderRow input{flex:1;cursor:pointer}.sliderRow b{min-width:46px;text-align:right;color:var(--accent)}.smartBox{margin:13px 0 1px 43px}.smartInput{width:100%;border:1px solid var(--line);background:var(--sheet);color:var(--text);border-radius:13px;padding:11px 12px;outline:0}.smartInput:focus{border-color:var(--accent)}.smartRules{margin-top:9px;padding:10px 12px;border-radius:13px;background:color-mix(in srgb,var(--accent) 16%,var(--card))}.smartRules span{display:block;font-weight:750;color:var(--accent);font-size:13px}.smartRules small{display:block;color:var(--muted);margin-top:3px;line-height:1.4}@media(max-width:480px){.sliderRow,.smartBox{margin-left:0}}
