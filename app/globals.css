@@ -35,3 +35,37 @@ button,input{font:inherit}
 @media(max-width:980px){.page{grid-template-columns:1fr;gap:38px;padding:34px 16px 52px}.intro{position:static;padding-top:0}h1{font-size:46px}.phone{min-height:0}}
 @media(max-width:480px){.chips,.sliderRow,.smartBox{margin-left:0}.featureCard{min-height:146px;padding:16px}.categoryTile{min-height:112px;padding:16px}}
 
+
+
+/* simple-menu-v2 */
+body{background:radial-gradient(circle at 88% 0%,rgba(37,244,238,.14),transparent 34%),radial-gradient(circle at 0% 92%,rgba(168,85,247,.14),transparent 38%),#0b1020}
+.eyebrow{color:#cbd5e1}.presetRow button.active{background:#dbeafe;border-color:#dbeafe;color:#17233f}
+.screen{animation:screenIn .38s cubic-bezier(.22,1,.36,1) both}
+@keyframes screenIn{from{opacity:0;transform:translateX(28px) scale(.985)}to{opacity:1;transform:translateX(0) scale(1)}}
+@keyframes itemIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.sectionLabel{margin:10px 6px 0;color:var(--muted);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.07em}
+.menuList,.quickList{display:grid;gap:10px}
+.menuRow,.quickRow{display:flex;align-items:center;gap:14px;width:100%;padding:16px;border-radius:24px;background:var(--card);color:var(--text);border:1px solid var(--line);text-align:left;cursor:pointer;animation:itemIn .45s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*55ms)}
+.menuRow:hover,.quickRow:hover{transform:translateY(-1px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.menuRow:active,.quickRow:active{transform:scale(.99)}
+.menuIcon{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--accent) 20%,var(--card));color:var(--accent)}
+.menuIcon .icon{width:26px;height:26px}
+.rowText{flex:1;min-width:0}.rowText b{display:block;font-size:17px}.rowText small{display:block;color:var(--muted);line-height:1.4;margin-top:3px}
+.phone .topProfile{background:var(--card);color:var(--text);border:1px solid var(--line)}
+.phone .topProfile small{color:var(--muted)}
+.phone .topProfile button{background:color-mix(in srgb,var(--accent) 16%,var(--card));color:var(--text)}
+.profileAvatar{background:var(--accent);color:#fff}
+.phone .categoryHero.simpleHero{display:flex;align-items:center;gap:16px;min-height:0;padding:22px;background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 24%,var(--card)),var(--card));color:var(--text);border:1px solid var(--line)}
+.simpleHero .heroIcon{background:color-mix(in srgb,var(--accent) 22%,var(--card));color:var(--accent);transform:none;flex:none}
+.simpleHero h2{margin:0;font-size:30px}.simpleHero p{color:var(--muted);opacity:1;margin-top:5px}
+.controlWrap{animation:itemIn .45s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*55ms)}
+.phone .control{background:var(--card);color:var(--text);border:1px solid var(--line)}
+.phone .controlIcon{background:color-mix(in srgb,var(--accent) 20%,var(--card));color:var(--accent)}
+.phone .chip{background:var(--sheet);color:var(--muted);border-color:var(--line)}
+.phone .smartInput{background:var(--sheet);color:var(--text);border-color:var(--line)}
+.phone .smartRules{background:color-mix(in srgb,var(--accent) 14%,var(--card))}
+.moreButton{width:100%;padding:15px;border-radius:999px;background:transparent;color:var(--text);border:1px solid var(--line);font-weight:800;cursor:pointer}
+.moreButton:hover{border-color:var(--accent);color:var(--accent)}
+.searchResults button{animation:itemIn .45s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*55ms)}
+@media(prefers-reduced-motion:reduce){.screen,.menuRow,.quickRow,.controlWrap,.searchResults button{animation:none}}
+
