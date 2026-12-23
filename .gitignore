@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+blender_models/
+blender_models.zip
+menu-mockups.html
+menu-mockups.png
+
