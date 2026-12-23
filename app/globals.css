@@ -91,3 +91,11 @@ h1{font-size:52px;line-height:1.02;letter-spacing:-.035em;margin:0 0 18px}
 .tab-compact .tabbar{margin:14px 34px 2px;padding:9px 16px;border-radius:18px}
 .tab-classic .tabbar{margin:18px -16px -22px;padding:14px 22px;border-radius:0;border-left:0;border-right:0;border-bottom:0}
 
+
+
+.phone .chip.active{background:var(--accent)!important;border-color:var(--accent)!important}
+.phone .switch.on{background:var(--accent)!important}
+.phone .tileIcon,.phone .controlIcon,.phone .support>span:first-child,.phone .tabPlus b{color:var(--accent)!important}
+.phone .backButton,.phone .previewButton{background:var(--accent)!important}
+.copyButton{border:0;background:#a855f7;color:#fff;border-radius:999px;padding:11px 16px;cursor:pointer;font-weight:700;margin:0 0 18px 10px}
+
